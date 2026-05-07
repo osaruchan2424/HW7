@@ -1,0 +1,459 @@
+[
+  {
+    "slide_index": 1,
+    "title_guess": "AI Screenplays",
+    "key_visuals": [
+      "A cartoon office setting, reminiscent of South Park, with a view of 'HOLLYWOOD' sign outside the window.",
+      "A character resembling a Hollywood executive or agent, pointing towards the right.",
+      "A cardboard box robot labeled 'A.W.E.S.O.M.-O' (AWESOM-O) on the desk.",
+      "Awards (Oscars, Emmys) displayed on a desk, suggesting success in the film industry.",
+      "A framed picture on the desk showing multiple cartoon characters, possibly a family or group.",
+      "A monitor on the wall displaying 'AWESOME-O' with 'LAME' stamped over it, indicating a negative reception.",
+      "A screenplay document on the desk.",
+      "An aquarium with an alien inside."
+    ],
+    "key_points": [
+      "The lecture introduces the topic of Artificial Intelligence in screenwriting.",
+      "It uses a satirical and pop culture reference (South Park's AWESOM-O episode) to frame the discussion.",
+      "The visual cues suggest a focus on the film and television industry (Hollywood, awards).",
+      "The 'AWESOME-O LAME' sign hints at potential challenges or criticisms regarding AI-generated content."
+    ],
+    "inferred_transition_from_prior": "This is the introductory slide, setting the stage for the lecture's topic using a humorous and culturally relevant visual metaphor.",
+    "questions_this_slide_answers": [
+      "What is the main topic of this presentation?",
+      "What industry will be the focus of the discussion?",
+      "What is the initial tone or approach to discussing AI in screenwriting?",
+      "Are there existing examples or perceptions of AI-generated screenplays?"
+    ]
+  },
+  {
+    "slide_index": 2,
+    "title_guess": "Generating Long Documents",
+    "key_visuals": [
+      "A text-heavy slide with a main title and four bullet points."
+    ],
+    "key_points": [
+      "Artificial Intelligence (AI) possesses the capability to generate lengthy and coherent text documents.",
+      "Examples of such documents include books, reports, and screenplays.",
+      "The lecture will specifically focus on developing an 'agentic flow' for generating movie screenplays.",
+      "The architectural approach used for screenplays is designed to be generalizable for generating other types of long text documents."
+    ],
+    "inferred_transition_from_prior": "Following an introductory and somewhat humorous slide about AI in screenwriting, this slide transitions to a more direct and technical explanation of the lecture's scope, defining AI's general capability in generating long documents and specifying the practical focus on screenplays.",
+    "questions_this_slide_answers": [
+      "What is the general capability of AI in text generation?",
+      "What are some examples of long documents AI can generate?",
+      "What specific task will be addressed in today's lecture?",
+      "Can the methods discussed for screenplays be applied to other types of documents?"
+    ]
+  },
+  {
+    "slide_index": 3,
+    "title_guess": "Challenge: \"One-Shot\" Long-Form Generation",
+    "key_visuals": [
+      "A text-heavy slide with a main title in bold blue text.",
+      "Two primary bullet points detailing the difficulties of AI generating long, coherent documents.",
+      "Two sub-bullet points under the second main point, explaining specific issues like 'lost in the middle' and 'context drift'."
+    ],
+    "key_points": [
+      "It is challenging for AI to generate a long, coherent document in a single, 'one-shot' attempt.",
+      "AI excels at generating small, local parts of a document but struggles to maintain coherence across the entire document (global coherence).",
+      "Specific problems include the AI becoming 'lost in the middle' of the document.",
+      "Another issue is 'context drift,' where the AI can hallucinate or lose focus on the main topic when generating deep into the document."
+    ],
+    "inferred_transition_from_prior": "Following the previous slide's assertion that AI can generate long documents, this slide immediately introduces the significant challenges and limitations of this capability, specifically when attempting a 'one-shot' generation.",
+    "questions_this_slide_answers": [
+      "What are the primary difficulties in using AI to generate long documents in a single attempt?",
+      "Why is it hard for AI to maintain coherence across an entire long document?",
+      "What does it mean for an AI to get 'lost in the middle' of a document?",
+      "What is 'context drift' and how does it affect AI-generated long documents?"
+    ]
+  },
+  {
+    "slide_index": 4,
+    "title_guess": "Movie Screenplays",
+    "key_visuals": [
+      "A text-heavy slide with a main title in bold blue text.",
+      "Two primary bullet points explaining the elements and structure of screenplays.",
+      "Multiple sub-bullet points detailing specific elements like 'Story shape', 'Sequences', 'Premise', and 'Scenes'."
+    ],
+    "key_points": [
+      "Screenplays are complex documents with many different elements that AI needs to capture, including story shape, goals of sequences, and scene action and dialogue.",
+      "Screenplays possess a hierarchical structure, moving from broad concepts to specific details.",
+      "The hierarchical levels include: Premise (basic elements), Story arc (high-level plot structure), Sequences (more detailed plot), and Scenes (even more detailed plot)."
+    ],
+    "inferred_transition_from_prior": "Following the discussion of challenges in 'one-shot' long-form generation (Slide 3), this slide transitions to explain the inherent complexity and structured nature of movie screenplays, thereby justifying why a 'one-shot' approach is difficult and hinting at the need for a more structured generation method.",
+    "questions_this_slide_answers": [
+      "What are the key elements an AI needs to understand when generating a screenplay?",
+      "What is the underlying structure of a movie screenplay?",
+      "How does a screenplay break down from a high-level concept to detailed action?",
+      "Why might generating a screenplay be particularly challenging for AI given its structure?"
+    ]
+  },
+  {
+    "slide_index": 5,
+    "title_guess": "Screenplay Flow",
+    "key_visuals": [
+      "A flowchart diagram titled 'Screenplay Flow'.",
+      "Four distinct colored boxes representing stages: 'Premise' (blue), 'Arc' (purple), 'Sequences' (orange), and 'Scenes' (green).",
+      "Arrows indicating a flow: 'Premise' points to 'Arc', 'Arc' points to 'Sequences', and 'Arc' also points to 'Scenes'.",
+      "Each box contains a small document icon and a corresponding '.json' file name (e.g., 'premise.json', 'arc.json', 'sequence.json', 'scenes.json')."
+    ],
+    "key_points": [
+      "The slide visually represents the hierarchical and sequential flow for generating a screenplay.",
+      "It outlines the main stages of screenplay generation: Premise, Arc, Sequences, and Scenes.",
+      "The arrows indicate a dependency or progression from broader concepts (Premise, Arc) to more detailed components (Sequences, Scenes).",
+      "The '.json' file names suggest that each stage involves the generation or processing of structured data, likely in JSON format, implying a modular and data-driven approach.",
+      "The flow shows that 'Arc' is a central component that informs both 'Sequences' and 'Scenes'."
+    ],
+    "inferred_transition_from_prior": "Following the previous slide's explanation of the hierarchical elements of a screenplay (Premise, Story arc, Sequences, Scenes), this slide transitions to visually illustrate the *process* or *flow* by which these elements are generated or organized, likely as part of an AI system, thereby addressing the challenges of long-form generation by breaking it down into structured steps.",
+    "questions_this_slide_answers": [
+      "What is the overall process or flow for generating a screenplay?",
+      "How do the different hierarchical components of a screenplay relate to each other in a generation pipeline?",
+      "What are the distinct stages involved in creating a screenplay using this method?",
+      "Does the generation process involve intermediate data structures, and if so, what format might they take?",
+      "In what order are the 'Premise', 'Arc', 'Sequences', and 'Scenes' handled during generation?"
+    ]
+  },
+  {
+    "slide_index": 6,
+    "title_guess": "Premise Agent",
+    "key_visuals": [
+      "The 'AWESOM-O' robot image from the introductory slide, positioned in the top right corner, serving as a recurring visual motif.",
+      "A text-heavy slide with a main title 'Premise Agent' in bold blue text.",
+      "Four bullet points describing the functionality and output of the Premise Agent."
+    ],
+    "key_points": [
+      "The 'Premise Agent' is a chat-based AI designed to discuss and define the core concept of a movie with the user.",
+      "It helps in establishing fundamental elements such as the movie's title, logline (executive summary), main characters, genre, and central conflict.",
+      "Users can interact with the agent to generate plot ideas when facing creative blocks.",
+      "The process of defining these major movie elements through the chat can take several minutes.",
+      "Upon completion, the Premise Agent generates a structured output file named 'premise.json', containing the defined core elements."
+    ],
+    "inferred_transition_from_prior": "Following the 'Screenplay Flow' diagram (Slide 5) which identified 'Premise' as the initial stage and indicated its output as 'premise.json', this slide transitions to a detailed explanation of the 'Premise Agent' itself, elaborating on its function, interaction, and the specific information it helps define and generate, thereby detailing the first step in the overall screenplay generation process.",
+    "questions_this_slide_answers": [
+      "What is the 'Premise Agent' and what is its primary role?",
+      "What specific information or elements does the Premise Agent help define for a movie?",
+      "Can the Premise Agent assist with generating new ideas?",
+      "How long does the interaction with the Premise Agent typically take?",
+      "What is the output of the Premise Agent?"
+    ]
+  },
+  {
+    "slide_index": 7,
+    "title_guess": "Premise.json Example",
+    "key_visuals": [
+      "The title 'Premise.json' prominently displayed at the top.",
+      "A code block displaying a JSON object, representing the content of a 'premise.json' file.",
+      "The JSON object includes fields such as 'project_id', 'title', 'writers', 'source_script', 'format_notes', 'logline', 'genre', and 'themes'.",
+      "The 'logline' field describes a story involving 'Link', 'Princess Zelda', and 'Ganon', suggesting a Legend of Zelda-inspired premise.",
+      "The 'format_notes' field explicitly states: 'Awesome-O generated this from a CLI chat.'"
+    ],
+    "key_points": [
+      "This slide provides a concrete example of the 'premise.json' file, which is the output of the Premise Agent.",
+      "It demonstrates the structured format (JSON) in which the core movie concept is stored.",
+      "The example shows how key elements like the movie title, logline, genre (fantasy, action, adventure), and themes (hero's journey, destiny, courage, good versus evil, sacrifice) are captured.",
+      "The 'logline' offers a concise summary of the movie's plot, indicating the main character, conflict, and goal.",
+      "The 'format_notes' confirm that this specific premise was generated by the 'Awesome-O' AI through a command-line interface chat interaction, reinforcing the functionality described for the Premise Agent."
+    ],
+    "inferred_transition_from_prior": "Following the detailed explanation of the 'Premise Agent' and its function on the previous slide (Slide 6), this slide transitions to visually present an actual example of the 'premise.json' output, thereby illustrating the concrete result of the agent's work and solidifying the understanding of the first step in the screenplay generation flow.",
+    "questions_this_slide_answers": [
+      "What does the 'premise.json' file look like in practice?",
+      "What specific data fields are included in the 'premise.json' output?",
+      "How is the core movie concept, including logline, genre, and themes, structured within the JSON output?",
+      "Can we see an example of a movie premise generated by the AI?",
+      "What kind of details are captured at the premise stage of the screenplay generation process?"
+    ]
+  },
+  {
+    "slide_index": 8,
+    "title_guess": "Premise.json (Continued)",
+    "key_visuals": [
+      "A code block displaying a JSON object, continuing the example of the 'premise.json' file.",
+      "The JSON object includes fields such as 'central_conflict', 'setting' (with 'primary_time' and 'primary_places'), and 'protagonists'.",
+      "The 'central_conflict' describes Link's race against time to stop Aganhim and Ganon.",
+      "The 'setting' specifies 'High fantasy era, contemporary-feel for characters' and lists places like 'Hyrule Castle', 'Kakariko Village', 'Eastern Palace', 'Lost Woods', and 'Dark World'.",
+      "The 'protagonists' section details 'Link' with his role as an 'Unassuming hero' and his 'want' to save his uncle, rescue Zelda, and prevent destruction."
+    ],
+    "key_points": [
+      "This slide continues to illustrate the detailed content of the 'premise.json' file, building upon the example from the previous slide.",
+      "It showcases how the 'central_conflict' of the story is defined within the JSON, outlining the main antagonist and the hero's objective.",
+      "The 'setting' field provides specific details about the story's time period and key locations.",
+      "The 'protagonists' section elaborates on the main character, 'Link', including his name, role, and core motivation ('want').",
+      "This further demonstrates the granular level of detail captured at the premise stage, providing a comprehensive foundation for subsequent screenplay generation."
+    ],
+    "inferred_transition_from_prior": "Following the initial presentation of the 'premise.json' example on Slide 7, this slide transitions to a deeper dive into the same file, revealing additional detailed fields such as 'central_conflict', 'setting', and 'protagonists', thereby providing a more complete picture of the premise definition.",
+    "questions_this_slide_answers": [
+      "What other specific elements of a movie's premise are captured in the 'premise.json' file?",
+      "How is the central conflict of the story articulated in the premise output?",
+      "What details about the story's setting (time and places) are included in the premise?",
+      "How are the main protagonists, including their roles and motivations, defined at the premise stage?",
+      "What is the level of detail provided for the foundational elements of the story in the 'premise.json'?"
+    ]
+  },
+  {
+    "slide_index": 9,
+    "title_guess": "Premise.json (Continued)",
+    "key_visuals": [
+      "A code block displaying a JSON object, continuing the example of the 'premise.json' file.",
+      "The JSON object includes fields such as 'protagonists' (continuing from the previous slide), 'key_antagonist', 'key_ally', and 'stakes'.",
+      "The 'protagonists' section details 'Link's' role and 'want' (to save his uncle, rescue Zelda, prevent destruction).",
+      "The 'key_antagonist' section defines 'Aghanim' with his role ('Evil sorcerer, Ganon's pawn') and 'want' (to seal seven maidens, open portal to Dark World, release Ganon).",
+      "The 'key_ally' section defines 'Sahasrahla' with his role ('Village elder, wise man, guide') and 'want' (to guide Link to acquire the Master Sword and stop Aghanim).",
+      "The 'stakes' field describes 'The total conquest of the Light World by the dark lord Ganon, resulting in the enslavement or destruction of its inhabitants.'"
+    ],
+    "key_points": [
+      "This slide further elaborates on the 'premise.json' content, providing a more complete picture of the foundational story elements.",
+      "It details the 'protagonists' section, specifying Link's role as an 'Unassuming hero' and his overarching goal.",
+      "It introduces and defines the 'key_antagonist', Aghanim, outlining his role and his destructive objective.",
+      "It introduces and defines a 'key_ally', Sahasrahla, detailing his role as a guide and his objective to assist Link.",
+      "The 'stakes' of the story are clearly articulated, highlighting the dire consequences if the antagonist succeeds.",
+      "This demonstrates how the premise stage captures not only the hero but also the primary opposing forces, supporting characters, and the overall narrative stakes."
+    ],
+    "inferred_transition_from_prior": "Following the previous slide (Slide 8) which began detailing the 'premise.json' example with central conflict, setting, and protagonists, this slide transitions to a deeper continuation of the same file, now introducing the key antagonist, key ally, and the overall stakes, thereby completing the comprehensive definition of the story's core premise.",
+    "questions_this_slide_answers": [
+      "How are the key antagonist and key ally defined within the 'premise.json' file?",
+      "What specific details about the antagonist's role and objectives are captured at the premise stage?",
+      "What information about the key ally's role and purpose is included in the premise?",
+      "How are the overall stakes or consequences of the story articulated in the 'premise.json'?",
+      "What is the full scope of character and conflict definition within the story's premise?"
+    ]
+  },
+  {
+    "slide_index": 10,
+    "title_guess": "Arc Agent",
+    "key_visuals": [
+      "The 'AWESOM-O' robot image from the introductory slide, positioned in the top right corner, serving as a recurring visual motif.",
+      "A text-heavy slide with a main title 'Arc Agent' in bold blue text.",
+      "Four primary bullet points describing the functionality and output of the Arc Agent, with one sub-bullet point."
+    ],
+    "key_points": [
+      "The 'Arc Agent' is a chat-based AI designed to discuss and define the movie's story arc.",
+      "A story arc is composed of multiple acts.",
+      "The agent utilizes the previously generated 'premise.json' file as input to provide context for the story arc.",
+      "Users interact with the agent by describing the events for each act, then prompting the agent to draft each act sequentially.",
+      "The 'premise.json' file is crucial for giving the Arc Agent the necessary context to develop the story arc.",
+      "Upon completion, this agent generates a structured output file named 'arc.json'."
+    ],
+    "inferred_transition_from_prior": "Following the detailed explanation and examples of the 'premise.json' output (Slides 7, 8, 9), this slide transitions to the next stage in the screenplay generation flow, introducing the 'Arc Agent' which takes the established premise as input to develop the movie's story arc, as outlined in the 'Screenplay Flow' diagram (Slide 5).",
+    "questions_this_slide_answers": [
+      "What is the 'Arc Agent' and what is its purpose?",
+      "How does the 'Arc Agent' interact with the user?",
+      "What input does the 'Arc Agent' require, and where does it come from?",
+      "How does the 'Arc Agent' structure the story (e.g., into acts)?",
+      "What is the output of the 'Arc Agent'?",
+      "How does the premise inform the story arc generation?"
+    ]
+  },
+  {
+    "slide_index": 11,
+    "title_guess": "Arc.json Example (Act 3)",
+    "key_visuals": [
+      "The title 'Arc.json' prominently displayed at the top.",
+      "A code block displaying a JSON object, representing the content of an 'arc.json' file.",
+      "The JSON object specifically details 'act': 3, with fields such as 'label', 'approx_pages_note', 'dramatic_question', 'summary', 'turning_point_end', and 'must_hit_beats'.",
+      "The 'summary' field provides a detailed narrative of events for Act 3, continuing the Legend of Zelda-inspired story.",
+      "The 'must_hit_beats' field lists specific plot points or events that occur within Act 3."
+    ],
+    "key_points": [
+      "This slide provides a concrete example of the 'arc.json' file, which is the structured output of the Arc Agent.",
+      "It specifically illustrates the content and structure for 'Act 3' of the story arc, demonstrating how the overall narrative is broken down into distinct acts.",
+      "The JSON includes key information for each act, such as its 'label' (e.g., 'Battle Aghanim and the Dark World'), estimated page length ('approx_pages_note'), and a 'dramatic_question' to guide the act's progression.",
+      "A comprehensive 'summary' outlines the major events and character actions within the act, detailing Link's journey, confrontations, and objectives.",
+      "The 'turning_point_end' describes the resolution or cliffhanger at the conclusion of the act.",
+      "The 'must_hit_beats' array lists critical plot points that must occur within the act, providing a granular outline for subsequent scene generation."
+    ],
+    "inferred_transition_from_prior": "Following the introduction of the 'Arc Agent' and its function on the previous slide (Slide 10), this slide transitions to visually present an actual example of the 'arc.json' output, specifically detailing an act, thereby illustrating the concrete result of the agent's work and solidifying the understanding of the second step in the screenplay generation flow.",
+    "questions_this_slide_answers": [
+      "What does the 'arc.json' file look like in practice?",
+      "What specific data fields are included for each act within the 'arc.json' output?",
+      "How is a story act, including its summary, dramatic question, and key beats, structured within the JSON output?",
+      "Can we see an example of a movie act generated by the AI?",
+      "What level of detail is provided for the progression of the story arc at this stage?",
+      "What are 'must_hit_beats' and how do they guide the story within an act?"
+    ]
+  },
+  {
+    "slide_index": 12,
+    "title_guess": "Sequence Agent",
+    "key_visuals": [
+      "The 'AWESOM-O' robot image from the introductory slide, positioned in the top right corner, serving as a recurring visual motif.",
+      "A text-heavy slide with a main title 'Sequence Agent' in bold blue text.",
+      "Four primary bullet points describing the functionality, inputs, elements, and output of the Sequence Agent, with sub-bullet points."
+    ],
+    "key_points": [
+      "The 'Sequence Agent' is an automated AI, unlike the previous chat-based agents, responsible for writing the sequences of the movie for each act.",
+      "For each sequence, the agent takes 'premise.json' and 'arc.json' as inputs to provide a global view of the entire movie's context.",
+      "It also uses all previously generated sequences as input to maintain local context and ensure coherence for what should happen next.",
+      "Key elements defined for each sequence include its narrative 'Goal', 'Key locations' where events unfold, and an 'Exit beat' which describes how the sequence ends and transitions to the next.",
+      "Upon completion, this agent generates a structured output file named 'sequence.json'."
+    ],
+    "inferred_transition_from_prior": "Following the detailed explanation and examples of the 'arc.json' output (Slide 11), which defines the acts of the story, this slide transitions to the next logical step in the screenplay generation flow: introducing the 'Sequence Agent' that takes the established premise and arc as input to break down the acts into individual sequences, as outlined in the 'Screenplay Flow' diagram (Slide 5).",
+    "questions_this_slide_answers": [
+      "What is the 'Sequence Agent' and how does it differ from previous agents (e.g., chat-based)?",
+      "What is the primary function of the Sequence Agent?",
+      "What inputs does the Sequence Agent require to generate a sequence, and what context do they provide?",
+      "What are the key structural elements that define a movie sequence?",
+      "How does the Sequence Agent maintain both global and local coherence?",
+      "What is the output of the 'Sequence Agent'?"
+    ]
+  },
+  {
+    "slide_index": 13,
+    "title_guess": "Sequence.json Example",
+    "key_visuals": [
+      "The title 'Sequence.json' prominently displayed at the top.",
+      "A code block displaying a JSON object, representing the content of a 'sequence.json' file.",
+      "The JSON object includes fields such as 'project_id', 'sequence_count' (set to 8), 'note', and an array named 'sequences'.",
+      "The 'sequences' array contains an object for 'id': 'SEQ1', which details the first sequence.",
+      "This sequence object has fields like 'id', 'title', 'act' (set to 1), 'goal', 'emotional_tone', 'key_locations' (e.g., 'Link's Home', 'Hyrule Castle (Outer Walls)'), and 'exit_beat'.",
+      "The content within these fields continues the Legend of Zelda-inspired story, detailing Link's call to adventure and preparation."
+    ],
+    "key_points": [
+      "This slide provides a concrete example of the 'sequence.json' file, which is the structured output of the Sequence Agent.",
+      "It demonstrates the JSON format for defining individual sequences within a movie, showing how an act is broken down into smaller narrative units.",
+      "The example specifically illustrates the content and structure for the first sequence ('SEQ1') of 'Act 1'.",
+      "Key information for each sequence includes its 'id', 'title' ('Zelda's Urgent Plea'), 'act' number, a narrative 'goal', 'emotional_tone' ('Urgent, sorrowful, determined'), 'key_locations', and an 'exit_beat' that describes the transition to the next sequence.",
+      "The 'sequence_count' field indicates the total number of sequences generated for the entire project, providing an overview of the narrative breakdown."
+    ],
+    "inferred_transition_from_prior": "Following the introduction of the 'Sequence Agent' and its function on the previous slide (Slide 12), which stated its output is 'sequence.json', this slide transitions to visually present an actual example of that 'sequence.json' output, thereby illustrating the concrete result of the agent's work and solidifying the understanding of this stage in the screenplay generation flow.",
+    "questions_this_slide_answers": [
+      "What does the 'sequence.json' file look like in practice?",
+      "What specific data fields are included for each sequence within the 'sequence.json' output?",
+      "How is a movie sequence, including its goal, emotional tone, locations, and exit beat, structured within the JSON output?",
+      "Can we see an example of a movie sequence generated by the AI?",
+      "What level of detail is provided for individual sequences?",
+      "How many sequences are generated for the entire project, as indicated by the 'sequence_count'?"
+    ]
+  },
+  {
+    "slide_index": 14,
+    "title_guess": "Scene Agent",
+    "key_visuals": [
+      "The 'AWESOM-O' robot image from the introductory slide, positioned in the top right corner, serving as a recurring visual motif.",
+      "A text-heavy slide with a main title 'Scene Agent' in bold blue text.",
+      "Four primary bullet points describing the functionality, inputs, elements, and output of the Scene Agent, with sub-bullet points."
+    ],
+    "key_points": [
+      "The 'Scene Agent' is an automated AI, similar to the Sequence Agent, responsible for writing the individual scenes of the movie for each sequence.",
+      "For each scene, the agent takes 'premise.json', 'arc.json', and 'sequence.json' as inputs to provide a global view of the entire movie's context.",
+      "It also uses all scenes generated so far within the current sequence and from the previous sequence to maintain local context and ensure logical progression.",
+      "Primary elements defined for each scene include the 'Slug line' (indicating the scene's location) and 'Blocks' (containing a series of actions and dialogues).",
+      "Upon completion, this agent generates a structured output file named 'scenes.json'."
+    ],
+    "inferred_transition_from_prior": "Following the detailed explanation and examples of the 'sequence.json' output (Slide 13), which defines the sequences of the story, this slide transitions to the final and most granular step in the screenplay generation flow: introducing the 'Scene Agent' that takes the established premise, arc, and sequences as input to generate the actual scenes, thereby completing the hierarchical breakdown of the screenplay as outlined in the 'Screenplay Flow' diagram (Slide 5).",
+    "questions_this_slide_answers": [
+      "What is the 'Scene Agent' and what is its primary role in screenplay generation?",
+      "How does the Scene Agent differ from the chat-based agents (Premise, Arc)?",
+      "What inputs does the Scene Agent require, and what context do they provide (global vs. local)?",
+      "What are the key structural elements that define a movie scene within this system?",
+      "How does the Scene Agent ensure coherence across scenes and sequences?",
+      "What is the final output file generated by the 'Scene Agent'?"
+    ]
+  },
+  {
+    "slide_index": 15,
+    "title_guess": "Scenes.json Example",
+    "key_visuals": [
+      "The title 'Scenes.json' prominently displayed at the top.",
+      "A code block displaying a JSON array named 'scenes', representing the content of a 'scenes.json' file.",
+      "The 'scenes' array contains an object for 'id': 'S0001', which details the first scene.",
+      "This scene object has fields like 'id', 'slug_id', 'slugline' ('INT. LINK'S HOME - NIGHT'), 'line_start', 'sequence_id' ('SEQ1'), and an array named 'blocks'.",
+      "The 'blocks' array contains objects of 'kind': 'action' (describing Link sleeping, a whisper, Link waking, Link clutching his head with visions) and 'kind': 'dialogue' (from 'ZELDA (V.O.)' saying 'Link... help me... I'm trapped in the castle... Aghanim... has me...')."
+    ],
+    "key_points": [
+      "This slide provides a concrete example of the 'scenes.json' file, which is the structured output of the Scene Agent.",
+      "It demonstrates the JSON format for defining individual scenes within a movie, showing the most granular level of the screenplay.",
+      "The example specifically illustrates the content and structure for the first scene ('S0001') of 'Sequence 1' ('SEQ1').",
+      "Key information for each scene includes its 'id', 'slug_id', 'slugline' (scene heading), and the 'sequence_id' it belongs to.",
+      "The core content of the scene is broken down into an array of 'blocks', which can be either 'action' or 'dialogue'.",
+      "Action blocks contain descriptive text for visual and auditory events, while dialogue blocks specify the 'character', 'lines', and optional 'parenthetical' notes.",
+      "The content continues the Legend of Zelda-inspired story, detailing Link's awakening to Zelda's telepathic plea for help, setting up the initial conflict."
+    ],
+    "inferred_transition_from_prior": "Following the introduction of the 'Scene Agent' and its function on the previous slide (Slide 14), which stated its output is 'scenes.json', this slide transitions to visually present an actual example of that 'scenes.json' output, thereby illustrating the concrete result of the agent's work and solidifying the understanding of the final stage in the screenplay generation flow.",
+    "questions_this_slide_answers": [
+      "What does the 'scenes.json' file look like in practice?",
+      "What specific data fields are included for each scene within the 'scenes.json' output?",
+      "How is a movie scene, including its slugline, action, and dialogue, structured within the JSON output?",
+      "Can we see an example of a movie scene generated by the AI?",
+      "What level of detail is provided for individual scenes?",
+      "How are action and dialogue differentiated and structured within a scene's 'blocks'?"
+    ]
+  },
+  {
+    "slide_index": 16,
+    "title_guess": "Enhancement Agents",
+    "key_visuals": [
+      "A robot labeled 'ENHANCEMENT AGENT' in the top right, similar to the 'AWESOM-O' motif but specifically for enhancement.",
+      "A flowchart diagram at the bottom, similar to the 'Screenplay Flow' from Slide 5, showing 'Premise', 'Arc', 'Sequences', and 'Scenes' boxes.",
+      "Small robot icons (representing enhancement agents) are positioned with arrows between the 'Premise' and 'Arc' boxes, and between the 'Arc' and 'Scenes' boxes, indicating their role in the flow.",
+      "Text describing how to improve the agentic flow by enhancing intermediate outputs."
+    ],
+    "key_points": [
+      "The 'agentic flow' for screenplay generation can be improved by using specialized 'Enhancement Agents'.",
+      "These agents are designed to refine and enhance the quality of the intermediate outputs generated at each stage (premise, arc, sequences, scenes).",
+      "Specific goals of enhancement include writing better sequences or scenes, cleaning up the premise, and making the story arc more creative.",
+      "The visual diagram illustrates that these enhancement agents are integrated into the existing generation pipeline, acting on the outputs between stages."
+    ],
+    "inferred_transition_from_prior": "Following the detailed explanation of all the core agents (Premise, Arc, Sequence, Scene) and their respective outputs, which complete the initial generation of a screenplay, this slide transitions to the next logical step: how to *improve* or *refine* the generated content, introducing the concept of 'Enhancement Agents' to elevate the quality of the intermediate outputs.",
+    "questions_this_slide_answers": [
+      "How can the quality of the AI-generated screenplay be improved after its initial generation?",
+      "What are 'Enhancement Agents' and what is their role in the screenplay generation process?",
+      "At what stages of the agentic flow can these enhancement agents intervene?",
+      "What specific aspects of the screenplay (premise, arc, sequences, scenes) can be improved by these agents?",
+      "How do enhancement agents fit into or modify the existing screenplay generation pipeline?"
+    ]
+  },
+  {
+    "slide_index": 17,
+    "title_guess": "Generalizing to Other Documents",
+    "key_visuals": [
+      "A main title 'Generalizing to Other Documents' in bold blue text.",
+      "A bullet point stating: 'By modifying the agent prompts, this hierarchical flow can be used for other long text documents'.",
+      "A table with five columns: 'Document', 'Premise', 'Arc', 'Sequence', 'Scene', and 'Artist Rendering'.",
+      "Rows in the table list different document types: 'Book', 'Podcast', 'Song', 'Lecture', 'Business plan'.",
+      "Each row maps the hierarchical stages (Premise, Arc, Sequence, Scene) to analogous components for that specific document type (e.g., for 'Book': Premise -> Premise, Arc -> Table of contents, Sequence -> Chapter, Scene -> Sub-chapter; for 'Lecture': Premise -> Learning objective, Arc -> Outline, Sequence -> Module, Scene -> Slide).",
+      "The 'Artist Rendering' column contains small cartoon images, likely depicting the AWESOM-O robot in contexts relevant to each document type (e.g., writing a book, hosting a podcast)."
+    ],
+    "key_points": [
+      "The hierarchical agentic flow developed for screenplays is highly generalizable and can be adapted for generating other types of long text documents.",
+      "Adaptation is achieved by modifying the 'agent prompts' that guide the AI at each stage.",
+      "The slide provides concrete examples of how the 'Premise', 'Arc', 'Sequence', and 'Scene' stages map to structural components of various documents.",
+      "Examples include books (Premise, Table of contents, Chapter, Sub-chapter), podcasts (Concept, Flow/format, Segment, Beat), songs (Premise, Structure, Verse, Couplet), lectures (Learning objective, Outline, Module, Slide), and business plans (Value prop, Outline, Section, Sub-section).",
+      "This demonstrates the versatility and broad applicability of the proposed AI architecture beyond just screenwriting."
+    ],
+    "inferred_transition_from_prior": "Following the discussion of 'Enhancement Agents' to improve the quality of screenplay generation (Slide 16), this slide transitions to demonstrate the broader applicability and generalizability of the entire hierarchical agentic flow, showing how the same architecture can be adapted to generate a wide array of other long text documents, fulfilling a promise made early in the lecture (Slide 2).",
+    "questions_this_slide_answers": [
+      "Is the AI-driven hierarchical generation framework limited only to screenplays?",
+      "How can the 'Premise', 'Arc', 'Sequence', and 'Scene' structure be applied to other types of long documents?",
+      "What specific examples of other documents can be generated using this approach?",
+      "What modifications are needed to adapt the agentic flow for different document types?",
+      "What are the analogous components for a book, podcast, song, lecture, or business plan within this framework?"
+    ]
+  },
+  {
+    "slide_index": 18,
+    "title_guess": "Coding Session",
+    "key_visuals": [
+      "The main title 'Coding Session' in bold blue text.",
+      "Three bullet points outlining practical tasks: 'Write a short screenplay using Awesome-O', 'Add enhancement agents to the agentic flow', 'Modify Awesome-O for different document types'.",
+      "A flowchart diagram, identical to the 'Screenplay Flow' from Slide 5, illustrating the hierarchical generation process: 'Premise' (blue), 'Arc' (purple), 'Sequences' (orange), and 'Scenes' (green) boxes.",
+      "Small robot icons (AWESOM-O) with arrows indicating the flow and the agents' roles between 'Premise' and 'Arc', 'Arc' and 'Sequences', and 'Arc' and 'Scenes'.",
+      "Each box in the flowchart includes its corresponding '.json' file name (e.g., 'premise.json', 'arc.json', 'sequence.json', 'scenes.json')."
+    ],
+    "key_points": [
+      "This slide outlines the practical activities or goals for a 'Coding Session' related to the Awesome-O AI framework.",
+      "The first objective is to apply the framework to generate a short screenplay.",
+      "The second objective involves integrating enhancement agents to improve the quality of the generated content.",
+      "The third objective focuses on adapting the Awesome-O framework to generate different types of long text documents, demonstrating its versatility.",
+      "The visual flowchart serves as a reminder of the core hierarchical generation process that underpins these activities."
+    ],
+    "inferred_transition_from_prior": "Following the detailed explanation of the framework's generalizability to other document types (Slide 17), this slide transitions from theoretical understanding to practical application, proposing a 'Coding Session' to implement the discussed concepts of screenplay generation, enhancement, and generalization.",
+    "questions_this_slide_answers": [
+      "What are the practical applications or hands-on tasks associated with the Awesome-O framework?",
+      "How can users practically engage with the screenplay generation process?",
+      "What are the next steps for those looking to implement or experiment with the AI agents?",
+      "How can enhancement agents be integrated into the existing workflow?",
+      "What are the key areas for practical exploration of the Awesome-O system's capabilities?"
+    ]
+  }
+]

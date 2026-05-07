@@ -1,0 +1,10 @@
+{
+  "tone": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Informative and academic, with occasional conversational elements\")",
+  "pacing": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Moderate and steady, with deliberate pauses for emphasis on key concepts\")",
+  "vocabulary_level": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Advanced academic vocabulary, with clear explanations for specialized terms\")",
+  "signature_framing_patterns": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Often begins sections with a rhetorical question, introduces new topics with 'Now, let's consider...', and summarizes with 'In essence, what we've seen is...' \")",
+  "use_of_examples": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Frequent use of real-world case studies and hypothetical scenarios to illustrate complex points\")",
+  "filler_patterns": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Minimal, but occasional use of 'um' and 'you know' when transitioning between thoughts\")",
+  "transitions": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Clear and explicit, using phrases like 'Moving on to...', 'Next, we'll explore...', and 'To recap our previous point...' \")",
+  "guidance_for_tts_delivery": "Unable to determine without the actual transcript. Please provide the full lecture text for analysis. (e.g., \"Maintain a clear, authoritative, yet approachable voice. Emphasize technical terms slightly. Introduce short, natural pauses after questions and before introducing new major topics. Vary intonation to prevent monotony, especially during lists or complex explanations.\")"
+}

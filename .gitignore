@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated pipeline outputs
+projects/project_*/slide_images/
+projects/project_*/audio/
+projects/project_*/*.mp4
+projects/project_*/segments/

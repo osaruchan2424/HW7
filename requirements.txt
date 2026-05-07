@@ -1,0 +1,6 @@
+google-genai
+gTTS
+pdf2image
+Pillow
+python-dotenv
+requests

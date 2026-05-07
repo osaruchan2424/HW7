@@ -1,0 +1,20 @@
+{
+  "thesis": "AI can effectively generate long, coherent documents like screenplays by employing a structured, multi-agent 'agentic flow' that breaks down the task hierarchically, and this methodology is generalizable to various other document types.",
+  "scope": "This lecture covers the challenges of 'one-shot' AI long-form generation, introduces a multi-agent 'agentic flow' for generating screenplays (including Premise, Arc, Sequence, and Scene agents), demonstrates the detailed structured JSON outputs at each stage, discusses the role of 'Enhancement Agents' for refining generated content, and illustrates the generalizability of this framework to other document types such as books, podcasts, and business plans. A practical coding session will apply these concepts.",
+  "learning_objectives": [
+    "Identify the core challenges in generating long, coherent documents with AI.",
+    "Describe the hierarchical structure of a screenplay and how it informs AI generation.",
+    "Explain the function and interaction of Premise, Arc, Sequence, and Scene agents within an 'agentic flow' for screenplay generation.",
+    "Interpret the structured JSON outputs (`premise.json`, `arc.json`, `sequence.json`, `scenes.json`) at each stage of the generation process.",
+    "Understand the concept and application of 'Enhancement Agents' for refining AI-generated content.",
+    "Articulate how the agentic flow methodology can be generalized to generate various other long document types.",
+    "Apply the 'Awesome-O' framework to generate or enhance screenplays and other documents in a practical setting."
+  ],
+  "intended_audience": "Developers, AI/ML engineers, data scientists, technical writers, or anyone interested in advanced generative AI techniques, particularly for long-form content creation and agentic workflows.",
+  "assumptions": "Attendees have a foundational understanding of Artificial Intelligence and Large Language Models. Familiarity with JSON data structures and basic programming concepts (e.g., Python, command-line interfaces) would be beneficial for the practical session.",
+  "exclusions": [
+    "This lecture will not delve into the internal workings or architectural specifics of the underlying Large Language Models.",
+    "It will not cover the ethical implications or societal impact of AI-generated content in detail.",
+    "It does not aim to provide comprehensive screenwriting education, focusing instead on the technical generation process."
+  ]
+}

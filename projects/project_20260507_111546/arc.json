@@ -1,0 +1,87 @@
+{
+  "phases": [
+    {
+      "title": "Introduction & Problem Statement",
+      "description": "Setting the stage for AI in long-form content creation and identifying the core challenges of 'one-shot' generation."
+    },
+    {
+      "title": "Introducing the Agentic Flow Framework",
+      "description": "Presenting the hierarchical structure of screenplays and the overall multi-agent 'agentic flow' solution."
+    },
+    {
+      "title": "Deep Dive: Premise Agent",
+      "description": "Explaining the function of the Premise Agent and demonstrating its structured JSON output (`premise.json`)."
+    },
+    {
+      "title": "Deep Dive: Arc Agent",
+      "description": "Explaining the function of the Arc Agent, its reliance on `premise.json`, and demonstrating its structured JSON output (`arc.json`)."
+    },
+    {
+      "title": "Deep Dive: Sequence Agent",
+      "description": "Explaining the function of the automated Sequence Agent and demonstrating its structured JSON output (`sequence.json`)."
+    },
+    {
+      "title": "Deep Dive: Scene Agent",
+      "description": "Explaining the function of the automated Scene Agent and demonstrating its granular structured JSON output (`scenes.json`)."
+    },
+    {
+      "title": "Enhancement & Refinement",
+      "description": "Discussing the role and application of 'Enhancement Agents' to improve the quality of generated content at various stages."
+    },
+    {
+      "title": "Generalization & Broader Application",
+      "description": "Illustrating how the 'agentic flow' methodology can be adapted and applied to generate other types of long documents."
+    },
+    {
+      "title": "Practical Application & Conclusion",
+      "description": "Outlining the hands-on coding session to apply the framework and reinforcing the lecture's key concepts."
+    }
+  ],
+  "phase_to_slide_ranges": {
+    "Introduction & Problem Statement": [
+      1,
+      3
+    ],
+    "Introducing the Agentic Flow Framework": [
+      4,
+      5
+    ],
+    "Deep Dive: Premise Agent": [
+      6,
+      9
+    ],
+    "Deep Dive: Arc Agent": [
+      10,
+      11
+    ],
+    "Deep Dive: Sequence Agent": [
+      12,
+      13
+    ],
+    "Deep Dive: Scene Agent": [
+      14,
+      15
+    ],
+    "Enhancement & Refinement": [
+      16,
+      16
+    ],
+    "Generalization & Broader Application": [
+      17,
+      17
+    ],
+    "Practical Application & Conclusion": [
+      18,
+      18
+    ]
+  },
+  "escalation_pattern": "The lecture follows a 'Problem-Solution-Deep Dive-Expansion-Application' pattern. It starts by identifying a core challenge in AI long-form generation, introduces a hierarchical multi-agent framework as a solution, then systematically deep dives into each stage of the framework (Premise, Arc, Sequence, Scene) with concrete examples. It then expands on the framework's capabilities (enhancement, generalization) before concluding with a practical application session.",
+  "recap_strategy": "The lecture employs several recap strategies: each agent's output builds upon the previous, implicitly reinforcing the flow; recurring visual flowcharts provide a consistent summary of the process; the 'Generalizing to Other Documents' section implicitly recaps the hierarchical structure by mapping it to diverse document types; and the concluding 'Coding Session' provides a hands-on opportunity to apply and solidify understanding of the entire framework.",
+  "expected_takeaways": [
+    "Identify the core challenges in generating long, coherent documents with AI.",
+    "Describe and interpret the hierarchical structure and outputs of the 'agentic flow' for screenplay generation (Premise, Arc, Sequence, Scene agents).",
+    "Understand the concept and application of 'Enhancement Agents' for refining AI-generated content.",
+    "Articulate how the agentic flow methodology can be generalized to various other long document types.",
+    "Gain practical skills to apply the 'Awesome-O' framework to generate or enhance screenplays and other documents."
+  ]
+}

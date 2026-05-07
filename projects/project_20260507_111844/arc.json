@@ -1,0 +1,75 @@
+{
+  "phases": [
+    {
+      "act": 1,
+      "label": "The Call to Adventure",
+      "approx_pages_note": "Approx 25-30 pages",
+      "dramatic_question": "Will Link answer the call and begin his perilous journey to save Hyrule?",
+      "summary": "Link is introduced as a seemingly ordinary boy in Hyrule. A telepathic plea from Princess Zelda, trapped in Hyrule Castle, serves as the inciting incident. Link's uncle goes to rescue her but is wounded. Link, guided by Zelda's voice, ventures into the castle, finds his uncle, and receives his sword and shield, along with a dying plea to save Zelda. Link rescues Zelda from her cell, but she is captured again by Aghanim's forces. Link escapes the castle, realizing the grave danger facing Hyrule.",
+      "turning_point_end": "Link escapes Hyrule Castle, now fully aware of Aghanim's power and Zelda's capture, committing to his quest.",
+      "must_hit_beats": [
+        "Link's ordinary life in Hyrule",
+        "Zelda's telepathic plea for help",
+        "Link's uncle leaves to rescue Zelda",
+        "Link follows his uncle into Hyrule Castle",
+        "Link finds his uncle wounded and receives his sword/shield",
+        "Link navigates the castle dungeon and rescues Zelda from her cell",
+        "Zelda is recaptured by Aghanim's forces",
+        "Link makes a desperate escape from Hyrule Castle"
+      ]
+    },
+    {
+      "act": 2,
+      "label": "The Quest for Power",
+      "approx_pages_note": "Approx 50-60 pages",
+      "dramatic_question": "Can Link gather the necessary strength and artifacts to confront Aghanim before it's too late?",
+      "summary": "Guided by Sahasrahla, Link embarks on a perilous quest to gather the three Pendants of Virtue, which are necessary to wield the legendary Master Sword. He travels through treacherous lands, explores ancient dungeons like the Eastern Palace, Desert Palace, and Tower of Hera, overcoming formidable monsters and intricate puzzles. During this journey, Aghanim's dark influence spreads, and more maidens are sealed, strengthening the portal to the Dark World. Link faces increasing challenges, learns about his destiny, and grows in power. He finally obtains the Master Sword, but Aghanim's ritual to fully open the Dark World is nearing completion, with the last maiden sealed.",
+      "turning_point_end": "Link acquires the Master Sword, but Aghanim has sealed the last maiden, fully opening the portal to the Dark World. Link must now confront Aghanim directly.",
+      "must_hit_beats": [
+        "Link meets Sahasrahla and learns of the Pendants of Virtue",
+        "Link begins his quest for the three Pendants",
+        "Explores the Eastern Palace and defeats its boss",
+        "Aghanim seals the first maiden",
+        "Explores the Desert Palace and defeats its boss",
+        "Aghanim seals more maidens",
+        "Explores the Tower of Hera and defeats its boss",
+        "Link acquires all three Pendants",
+        "Link obtains the Master Sword",
+        "Aghanim seals the final maiden, fully opening the portal to the Dark World"
+      ]
+    },
+    {
+      "act": 3,
+      "label": "Battle Aghanim and the Dark World",
+      "approx_pages_note": "Approx 30-40 pages",
+      "dramatic_question": "Can Link defeat Aghanim, conquer the Dark World, and ultimately vanquish Ganon to restore peace to Hyrule?",
+      "summary": "Link confronts Aghanim in Hyrule Castle, defeating him. However, Aghanim's defeat merely opens the portal to the Dark World, revealing Ganon's true influence. Link is transported to the desolate Dark World, where he must navigate treacherous landscapes and face corrupted versions of Hyrule's inhabitants. He discovers the imprisoned maidens and, with their help, finds Ganon's stronghold. A final, epic confrontation ensues between Link and Ganon, culminating in Ganon's defeat and the restoration of the Light World. Link rescues Princess Zelda, and Hyrule returns to peace.",
+      "turning_point_end": "Ganon is defeated, Princess Zelda is rescued, and the Light World is restored to peace, fulfilling Link's destiny.",
+      "must_hit_beats": [
+        "Link confronts Aghanim",
+        "Aghanim's defeat opens Dark World portal",
+        "Link enters Dark World",
+        "Navigates Dark World challenges",
+        "Finds imprisoned maidens",
+        "Locates Ganon's stronghold",
+        "Final confrontation with Ganon",
+        "Ganon's defeat",
+        "Princess Zelda rescued",
+        "Hyrule restored to peace"
+      ]
+    }
+  ],
+  "phase_to_slide_ranges": {
+    "Arc Agent Introduction": "10",
+    "Arc.json Example": "11"
+  },
+  "escalation_pattern": "The story escalates from an initial, localized threat (Zelda's capture, Aghanim's emergence) to a broader, existential crisis for Hyrule. Act 1 establishes the immediate danger and Link's commitment. Act 2 details Link's journey to gain power while Aghanim's influence grows and the Dark World portal opens, raising the stakes significantly. Act 3 culminates in a direct confrontation with the ultimate evil (Ganon) in a transformed world, determining the fate of all Hyrule.",
+  "recap_strategy": "To recap the story arc, one would first provide a high-level overview of the entire narrative progression from the premise. Then, each act would be summarized sequentially, highlighting its dramatic question, key events, and the turning point that propels the story into the next act. Emphasis would be placed on how each act builds upon the previous one, leading to the final resolution.",
+  "expected_takeaways": [
+    "Understand that the story arc provides the high-level, multi-act structure of the narrative.",
+    "Recognize that the Arc Agent breaks down the overall story into distinct acts, each with its own dramatic question and key beats.",
+    "Explain how the 'premise.json' serves as crucial context for generating a coherent story arc.",
+    "Identify the key components of an act within the 'arc.json' (label, summary, dramatic question, must-hit beats, turning point).",
+    "Appreciate how the story arc ensures global coherence and guides the subsequent generation of sequences and scenes."
+  ]
+}

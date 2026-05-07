@@ -1,0 +1,19 @@
+{
+  "phases": [
+    "Act 1: Setup",
+    "Act 2: Confrontation",
+    "Act 3: Resolution"
+  ],
+  "phase_to_slide_ranges": {
+    "Story Arc Generation": "10-11"
+  },
+  "escalation_pattern": "The story arc is developed sequentially, act by act, building upon the established premise. Each act introduces a 'dramatic question' and culminates in a 'turning_point_end', ensuring a progressive increase in narrative tension and complexity towards the story's resolution. The 'must_hit_beats' within each act further guide this escalation.",
+  "recap_strategy": "The 'Arc Agent' leverages the `premise.json` as its primary input to maintain global context and ensure the story arc remains faithful to the movie's core concept, characters, and central conflict. This ensures coherence and consistency across all acts.",
+  "expected_takeaways": [
+    "Understand that the 'Arc Agent' is a chat-based AI responsible for defining the movie's high-level story arc.",
+    "Recognize that a story arc is composed of multiple acts, each with specific dramatic questions and turning points.",
+    "Grasp that the `premise.json` is a crucial input, providing essential context for the 'Arc Agent' to develop the story.",
+    "Learn about the iterative user interaction where acts are described and then drafted sequentially.",
+    "Identify the key components of the `arc.json` output, including act labels, approximate page counts, dramatic questions, summaries, turning points, and 'must-hit beats'."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "thesis": "This lecture presents a hierarchical, agent-based AI framework designed to overcome the challenges of generating long, coherent text documents, focusing specifically on its application to movie screenplays, and demonstrating its generalizability to other complex document types.",
+  "scope": "The lecture covers the limitations of 'one-shot' AI generation for long documents, introduces a multi-agent 'agentic flow' for screenplay creation (Premise, Arc, Sequence, and Scene Agents), details their structured JSON outputs, explores the role of 'Enhancement Agents' for refinement, and illustrates how this framework can be generalized to generate various other long-form text documents such as books, podcasts, songs, lectures, and business plans. A practical coding session is also outlined.",
+  "learning_objectives": [
+    "Understand the inherent challenges of generating long, coherent documents using AI in a single attempt.",
+    "Describe the hierarchical structure of movie screenplays and how it informs AI generation.",
+    "Explain the functionality and interaction of the Premise, Arc, Sequence, and Scene Agents within the agentic flow.",
+    "Identify the structured JSON outputs produced by each agent and their role in maintaining coherence.",
+    "Recognize the potential of Enhancement Agents to improve the quality of intermediate outputs.",
+    "Demonstrate the adaptability of the hierarchical agentic flow for generating diverse long text documents beyond screenplays.",
+    "Be prepared to apply the framework in a practical coding session to generate screenplays, integrate enhancements, or generalize to new document types."
+  ],
+  "intended_audience": "AI/ML practitioners, developers, researchers in generative AI and NLP, content creators, screenwriters, and anyone interested in advanced applications of AI for long-form creative or structured document generation.",
+  "assumptions": "Attendees have a foundational understanding of Artificial Intelligence and Natural Language Processing concepts, familiarity with structured data formats (e.g., JSON), and an interest in the application of AI to complex text generation tasks. Basic programming knowledge is beneficial for the practical session.",
+  "exclusions": "This lecture does not delve into the deep technical architecture or specific algorithms of the underlying Large Language Models (LLMs) powering the agents. It also does not cover detailed prompt engineering strategies, specific programming language implementations, or a comprehensive artistic critique of AI-generated content beyond the structural and coherence aspects."
+}
